@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lo quieres, te lo vendo - Inicio</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>Lo quieres, te lo vendo</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                    <li><a href="estadisticas.html">Estadísticas</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- ...existing code... -->
+        <section class="hero">
+            <img src="img/images (5).jpg" alt="Banner principal" style="width:50%ax-height:100px;object-fit:cover;">
+            <h2>Bienvenido a nuestro sistema de gestión</h2>
+            <p>Gestiona tus pedidos, clientes y productos de forma eficiente</p>
+        </section>
+
+        <section id="productos" class="productos">
+            <h2>Nuestros Productos</h2>
+            <div class="grid-productos">
+                <div class="producto">
+                    <img src="img/61182-producto-1.jpg" alt="Producto 1"
+                        style="width:100px;height:100px;object-fit:cover;">
+                    <h3>Producto 1</h3>
+                    <p>Descripción del producto 1</p>
+                    <p class="precio">$10.000</p>
+                </div>
+                <div class="producto">
+                    <img src="img/images.jpg" alt="Producto 2" style="width:100px;height:100px;object-fit:cover;">
+                    <h3>Producto 2</h3>
+                    <p>Descripción del producto 2</p>
+                    <p class="precio">$15.000</p>
+                </div>
+                <div class="producto">
+                    <img src="img/standard_resolution-630.jpg.webp" alt="Producto 3"
+                        style="width:100px;height:100px;object-fit:cover;">
+                    <h3>Producto 3</h3>
+                    <p>Descripción del producto 3</p>
+                    <p class="precio">$20.000</p>
+                </div>
+            </div>
+        </section>
+        <!-- ...existing code... -->
+
+        <h2>Bienvenido a nuestro sistema de gestión</h2>
+        <p>Gestiona tus pedidos, clientes y productos de forma eficiente</p>
+        </section>
+
+        <section id="productos" class="productos">
+            <h2>Nuestros Productos</h2>
+            <div class="grid-productos">
+                <div class="producto">
+                    <h3>Producto 1</h3>
+                    <p>Descripción del producto 1</p>
+                    <p class="precio">$10.000</p>
+                </div>
+                <div class="producto">
+                    <h3>Producto 2</h3>
+                    <p>Descripción del producto 2</p>
+                    <p class="precio">$15.000</p>
+                </div>
+                <div class="producto">
+                    <h3>Producto 3</h3>
+                    <p>Descripción del producto 3</p>
+                    <p class="precio">$20.000</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contacto">
+            <h2>Formulario de Contacto</h2>
+            <form id="formContacto">
+                <div class="form-group">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                    <span class="error-message" id="errorNombre"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="error-message" id="errorEmail"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="telefono">Teléfono:</label>
+                    <input type="tel" id="telefono" name="telefono">
+                    <span class="error-message" id="errorTelefono"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+                    <span class="error-message" id="errorMensaje"></span>
+                </div>
+
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Lo quieres, te lo vendo - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script src="js/funciones.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estadísticas - Lo quieres, te lo vendo</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>Lo quieres, te lo vendo</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="index.html#productos">Productos</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                    <li><a href="estadisticas.html">Estadísticas</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Estadísticas de Ventas</h2>
+
+        <table id="tablaEstadisticas" class="display">
+            <thead>
+                <tr>
+                    <th>ID Producto</th>
+                    <th>Nombre</th>
+                    <th>Categoría</th>
+                    <th>Precio ($)</th>
+                    <th>Ventas (unidades)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>P001</td>
+                    <td>Laptop Gaming</td>
+                    <td>Tecnología</td>
+                    <td>1200.00</td>
+                    <td>15</td>
+                </tr>
+                <tr>
+                    <td>P002</td>
+                    <td>Smartphone Android</td>
+                    <td>Tecnología</td>
+                    <td>350.00</td>
+                    <td>32</td>
+                </tr>
+                <tr>
+                    <td>P003</td>
+                    <td>Auriculares Bluetooth</td>
+                    <td>Audio</td>
+                    <td>85.00</td>
+                    <td>45</td>
+                </tr>
+                <tr>
+                    <td>P004</td>
+                    <td>Tablet 10"</td>
+                    <td>Tecnología</td>
+                    <td>280.00</td>
+                    <td>18</td>
+                </tr>
+                <tr>
+                    <td>P005</td>
+                    <td>Smartwatch</td>
+                    <td>Wearables</td>
+                    <td>120.00</td>
+                    <td>29</td>
+                </tr>
+                <tr>
+                    <td>P006</td>
+                    <td>Teclado Mecánico</td>
+                    <td>Periféricos</td>
+                    <td>75.00</td>
+                    <td>38</td>
+                </tr>
+                <tr>
+                    <td>P007</td>
+                    <td>Monitor 24"</td>
+                    <td>Pantallas</td>
+                    <td>180.00</td>
+                    <td>12</td>
+                </tr>
+                <tr>
+                    <td>P008</td>
+                    <td>Impresora Multifunción</td>
+                    <td>Oficina</td>
+                    <td>220.00</td>
+                    <td>8</td>
+                </tr>
+                <tr>
+                    <td>P009</td>
+                    <td>Altavoz Inteligente</td>
+                    <td>Audio</td>
+                    <td>90.00</td>
+                    <td>25</td>
+                </tr>
+                <tr>
+                    <td>P010</td>
+                    <td>Cámara Web HD</td>
+                    <td>Video</td>
+                    <td>45.00</td>
+                    <td>41</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Lo quieres, te lo vendo - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.0.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="js/funciones.js"></script>
+    <script>
+        // Inicialización de DataTable
+        $(document).ready(function () {
+            $('#tablaEstadisticas').DataTable({
+                "language": {
+                    "url": "//cdn.datatables.net/plug-ins/1.13.6/i18n/es-ES.json"
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
